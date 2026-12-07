@@ -30,11 +30,13 @@ const MEDICATION_TYPE_LABELS: Record<string, string> = {
   vaccine: '疫苗'
 };
 
-/** 农事类型码 → 中文（对齐后端 djs_farm_work_type 12 类）。 */
+/** 农事类型码 → 中文（对齐后端 djs_farm_work_type）。 */
 const FARM_WORK_TYPE_LABELS: Record<string, string> = {
   tillage_break: '翻耕',
   tillage_prepare: '整地',
   fertilize: '施肥',
+  sowing: '播种',
+  planting: '种植/移栽',
   transplant: '移栽',
   water_fertilize: '水肥',
   irrigation: '浇灌',
@@ -44,6 +46,8 @@ const FARM_WORK_TYPE_LABELS: Record<string, string> = {
   rotation: '退茬',
   disaster: '灾害损失',
   harvest: '采摘',
+  harvest_start: '采摘开始',
+  harvest_end: '采摘完成',
   harvest_activity: '采摘活动'
 };
 
