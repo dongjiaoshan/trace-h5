@@ -166,11 +166,11 @@ const workSummary = computed(() => {
 });
 
 /**
- * 种植 / 采摘 两个农事节点的时间只显示日期（它们本就是按天记的农事，精确到时分秒无意义）；
+ * 种植、播种、移栽、采摘都是按天记的农事，只显示日期；
  * 其余节点（毛菜处理 / 产品生产 / 冷链运输 / 到店）保留时分秒。
  * 后端给的时间是 "YYYY-MM-DD HH:mm:ss"，按空格切首段取日期。
  */
-const FARM_WORK_NODES = new Set(['sowing', 'harvest']);
+const FARM_WORK_NODES = new Set(['sowing', 'seed_sow', 'transplanting', 'harvest']);
 function nodeTimeText(node: { traceContent?: string; traceTime?: string }): string {
   const t = node.traceTime ?? '';
   return FARM_WORK_NODES.has(node.traceContent ?? '') ? t.split(' ')[0] : t;

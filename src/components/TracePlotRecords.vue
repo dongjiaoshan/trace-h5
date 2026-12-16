@@ -5,10 +5,10 @@
       <div v-if="!showRecords" class="t-empty">暂无农事记录</div>
       <ol v-else class="pr-timeline">
         <li v-for="(r, idx) in shownRecords" :key="idx" class="pr-row">
-          <span class="pr-date">{{ r.date }}</span>
           <span class="pr-marker" aria-hidden="true">
             <span class="pr-dot" :style="{ background: dotColor(r.workType) }"></span>
           </span>
+          <span class="pr-date">{{ r.date }}</span>
           <span class="pr-type">{{ plotRecordLabel(r) }}</span>
         </li>
       </ol>
@@ -62,7 +62,7 @@ function dotColor(workType?: string): string {
 .pr-row {
   --pr-dot-center: 18px;
   display: grid;
-  grid-template-columns: 84px 12px minmax(0, 1fr);
+  grid-template-columns: 12px max-content minmax(0, 1fr);
   column-gap: 12px;
   line-height: 20px;
 }
@@ -96,13 +96,13 @@ function dotColor(workType?: string): string {
   font-size: 14px;
   font-weight: 600;
   color: trace.$trace-text-strong;
+  text-align: right;
   overflow-wrap: anywhere;
 }
 .pr-date {
   font-size: 12px;
   color: trace.$trace-text-faint;
   font-variant-numeric: tabular-nums;
-  text-align: right;
   white-space: nowrap;
 }
 </style>
