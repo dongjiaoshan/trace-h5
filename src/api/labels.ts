@@ -44,7 +44,7 @@ const FARM_WORK_TYPE_LABELS: Record<string, string> = {
   water_fertilize: '水肥',
   irrigation: '浇灌',
   weed: '除草',
-  pest_control: '病虫害防治',
+  pest_control: '生物防治',
   pruning: '整枝绑蔓',
   rotation: '退茬',
   disaster: '灾害损失',
