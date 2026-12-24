@@ -18,6 +18,8 @@ const TRACE_CONTENT_LABELS: Record<string, string> = {
   ship: '冷链运输',
   arrival: '到店',
   sowing: '种植',
+  seed_sow: '播种',
+  transplanting: '移栽',
   harvest: '采摘',
   veg_handle: '毛菜处理',
   pack: '产品生产'
@@ -30,20 +32,25 @@ const MEDICATION_TYPE_LABELS: Record<string, string> = {
   vaccine: '疫苗'
 };
 
-/** 农事类型码 → 中文（对齐后端 djs_farm_work_type 12 类）。 */
+/** 农事类型码 → 中文（对齐后端 djs_farm_work_type）。 */
 const FARM_WORK_TYPE_LABELS: Record<string, string> = {
   tillage_break: '翻耕',
   tillage_prepare: '整地',
   fertilize: '施肥',
+  sowing: '播种',
+  planting: '种植/移栽',
   transplant: '移栽',
+  transplanting: '移栽',
   water_fertilize: '水肥',
   irrigation: '浇灌',
   weed: '除草',
-  pest_control: '病虫防治',
+  pest_control: '生物防治',
   pruning: '整枝绑蔓',
   rotation: '退茬',
   disaster: '灾害损失',
   harvest: '采摘',
+  harvest_start: '采摘开始',
+  harvest_end: '采摘完成',
   harvest_activity: '采摘活动'
 };
 
